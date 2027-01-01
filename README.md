@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/0278-first-bad-version) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0825-friends-of-appropriate-ages](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/0825-friends-of-appropriate-ages) |
 | [0875-koko-eating-bananas](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/0875-koko-eating-bananas) |
@@ -342,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1406-stone-game-iii](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/1406-stone-game-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Digvijay-999/Leetcode-Prac-Repo/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
